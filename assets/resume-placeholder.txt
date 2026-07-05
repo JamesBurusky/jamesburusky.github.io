@@ -1,0 +1,5 @@
+Replace this file with your real résumé.
+
+Save it as: assets/resume.pdf
+Then update the download link in index.html:
+  <a href="assets/resume.pdf" class="btn btn-primary" download>Download résumé</a>
